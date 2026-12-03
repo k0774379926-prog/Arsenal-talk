@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gunners Talk | Arsenal Sports Blog</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f4f4;color:#222}
+.topbar{background:#111;color:#FFD700;text-align:center;padding:8px;font-size:13px;font-weight:bold;letter-spacing:1px}
+header{background:#EF0107;color:white;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header h1{font-size:22px}
+header h1 span{color:#FFD700}
+header .author{font-size:13px;font-weight:bold;background:white;color:#EF0107;padding:6px 12px;border-radius:20px}
+nav a{color:white;text-decoration:none;margin-left:12px;font-weight:bold;font-size:13px}
+nav a:hover{color:#FFD700}
+.hero{background:#111;color:white;padding:50px 20px;text-align:center}
+.hero h2{font-size:32px;margin-bottom:10px}
+.hero h2 span{color:#EF0107}
+.hero p{opacity:.8;max-width:600px;margin:0 auto 20px}
+.hero button{background:#EF0107;color:white;border:none;padding:12px 25px;border-radius:25px;font-weight:bold;cursor:pointer}
+.container{max-width:1000px;margin:20px auto;padding:0 15px}
+.section-title{margin:25px 0 10px;font-size:22px;border-left:5px solid #EF0107;padding-left:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:15px}
+.tag{background:#EF0107;color:white;font-size:11px;padding:4px 10px;border-radius:20px;display:inline-block}
+.card-body h3{margin:10px 0 8px;font-size:18px}
+.card-body p{font-size:14px;color:#555;line-height:1.5}
+.card-body small{color:#999}
+.read{color:#EF0107;font-weight:bold;text-decoration:none;display:inline-block;margin-top:10px}
+.match-box{background:linear-gradient(135deg,#111,#EF0107);color:white;text-align:center;padding:30px 20px;border-radius:12px}
+.match-box h2{font-size:30px}
+.match-box p{margin:10px 0;opacity:.9}
+.newsletter{background:#EF0107;color:white;padding:30px 20px;text-align:center;border-radius:12px;margin:30px 0}
+.newsletter input{padding:11px;width:70%;max-width:300px;border:none;border-radius:20px;margin-top:10px}
+.newsletter button{padding:11px 20px;border:none;border-radius:20px;background:#111;color:white;font-weight:bold;margin-left:5px;cursor:pointer}
+.comments-box{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.comments-box input,.comments-box textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:14px}
+.comments-box button{background:#EF0107;color:white;border:none;padding:12px 25px;border-radius:25px;font-weight:bold;cursor:pointer;width:100%}
+.comment{border-bottom:1px solid #eee;padding:12px 0}
+.comment b{color:#EF0107}
+.comment small{color:#999;display:block;margin:2px 0 5px}
+.comment p{font-size:14px;line-height:1.5}
+.like-btn{background:#f4f4f4;border:none;padding:5px 12px;border-radius:20px;cursor:pointer;font-size:13px;margin-top:5px}
+.about{background:white;padding:20px;border-radius:12px;line-height:1.6}
+footer{background:#111;color:white;text-align:center;padding:25px 20px;margin-top:20px;font-size:14px}
+footer .reg{color:#FFD700;font-weight:bold;font-size:15px;margin-top:8px}
+@media(max-width:600px){header{flex-direction:column;gap:10px} .hero h2{font-size:26px} .match-box h2{font-size:24px}}
+</style>
+</head>
+<body>
+
+<div class="topbar">UWISIZE KEVIN • GUNNERS TALK</div>
+
+<header>
+<h1>GUNNERS <span>TALK</span></h1>
+<div class="author">By Uwisize Kevin</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#news">News</a>
+<a href="#match">Match</a>
+<a href="#fans">Fan Zone</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h2>ARSENAL <span>NEWS, MATCHES & TALK</span></h2>
+<p>Your home for all things Arsenal - transfer news, match analysis, player ratings and fan opinions. COYG!</p>
+<button onclick="document.getElementById('match').scrollIntoView({behavior:'smooth'})">See Big Match Tomorrow ↓</button>
+</section>
+
+<div class="container">
+<h2 class="section-title" id="news">Latest News</h2>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800" alt="Football">
+<div class="card-body">
+<span class="tag">MATCH REPORT</span>
+<h3>Arsenal Win Big At The Emirates!</h3>
+<p>The Gunners put on a masterclass performance with 3 goals, high pressing and total control. Saka and Odegaard were on fire.</p>
+<small>16 Nov 2026 • By Uwisize Kevin</small><br>
+<a href="#fans" class="read">Comment →</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800" alt="Stadium">
+<div class="card-body">
+<span class="tag">TRANSFER</span>
+<h3>Arsenal Eyeing New Striker In January?</h3>
+<p>Reports say Arsenal are looking for a top striker to push for the title. Who should Arteta sign? Fans are debating.</p>
+<small>15 Nov 2026 • By Uwisize Kevin</small><br>
+<a href="#fans" class="read">Comment →</a>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=800" alt="Training">
+<div class="card-body">
+<span class="tag">ANALYSIS</span>
+<h3>Why Arsenal's Defence Is The Best In The League</h3>
+<p>Clean sheets, strong tackles, and smart positioning. We break down why Arsenal are so hard to score against.</p>
+<small>14 Nov 2026 • By Uwisize Kevin</small><br>
+<a href="#fans" class="read">Comment →</a>
+</div>
+</div>
+</div>
+
+<h2 class="section-title" id="match">Match Centre - THIS WEEKEND 🔥</h2>
+<div class="match-box">
+<span style="background:#FFD700;color:#111;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold">TITLE DECIDER • PREMIER LEAGUE</span>
+<h2 style="margin-top:15px">ARSENAL vs MAN CITY</h2>
+<p>Premier League • Emirates Stadium</p>
+<p><b>Sunday, 29 Nov 2026 • 7:30 PM EAT (Kampala) • 4:30 PM UK</b></p>
+<h3 style="color:#FFD700;margin-top:10px">Prediction: Arsenal 2 - 1 Man City</h3>
+<p style="font-size:14px;margin-top:10px">Arsenal are 6 points clear. A win moves us 9 points clear of City! Saka to score first.</p>
+</div>
+
+<!-- FAN ZONE -->
+<h2 class="section-title" id="fans">🔴 Fan Zone - Drop Your Comment</h2>
+<div class="comments-box">
+<p style="font-size:14px;color:#555">What is your score prediction for Arsenal vs Man City? Drop it below!</p>
+<input type="text" id="nameInput" placeholder="Your Name e.g. Kevin">
+<textarea id="commentInput" rows="3" placeholder="Write your prediction... e.g. Arsenal 2-1 City, Saka to score!"></textarea>
+<button onclick="addComment()">Post Comment 🔴</button>
+<div id="commentsList" style="margin-top:20px">
+<div class="comment">
+<b>Muhammad from Uganda</b><small>Just now • Gooner from Kampala</small>
+<p>Arsenal 2-1 City! Saka is unstoppable. COYG!</p>
+<button class="like-btn" onclick="likeComment(this)">❤️ Like (<span>12</span>)</button>
+</div>
+<div class="comment">
+<b>Owen from USA</b><small>2 hours ago</small>
+<p>Our defence is solid. Saliba + Gabriel = wall. Title is coming home!</p>
+<button class="like-btn" onclick="likeComment(this)">❤️ Like (<span>8</span>)</button>
+</div>
+</div>
+</div>
+
+<!-- NEWSLETTER -->
+<div class="newsletter">
+<h2>Join 5,000+ Gooners!</h2>
+<p>Get Arsenal news straight to your email every week.</p>
+<input type="email" id="emailInput" placeholder="Enter your email">
+<button onclick="subscribe()">Subscribe</button>
+<p id="subMsg" style="margin-top:10px;font-size:14px"></p>
+</div>
+
+<!-- ABOUT -->
+<h2 class="section-title" id="about">About Gunners Talk</h2>
+<div class="about">
+<p><b>Gunners Talk</b> is a fan-made blog for Arsenal supporters in Uganda and around the world. Created by <b>Uwisize Kevin</b>, a lifelong Gooner.</p>
+<p style="margin-top:10px">We cover match reports, transfers, analysis and fan opinions. No fake news, just real Gooner talk.</p>
+<p style="margin-top:10px;color:#EF0107;font-weight:bold">Once A Gooner, Always A Gooner! COYG!</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Gunners Talk | By Uwisize Kevin | COYG 🔴⚪</p>
+<p class="reg">DIT/26D/U/A0357</p>
+<p style="opacity:.6;margin-top:8px;font-size:12px"></p>
+</footer>
+
+<script>
+function addComment(){
+  let name = document.getElementById('nameInput').value.trim();
+  let text = document.getElementById('commentInput').value.trim();
+  if(!name || !text){ alert('Please enter your name and comment!'); return; }
+  let div = document.createElement('div');
+  div.className = 'comment';
+  div.innerHTML = '<b>'+name+'</b><small>Just now</small><p>'+text+'</p><button class="like-btn" onclick="likeComment(this)">❤️ Like (<span>0</span>)</button>';
+  document.getElementById('commentsList').prepend(div);
+  document.getElementById('nameInput').value = '';
+  document.getElementById('commentInput').value = '';
+}
+function likeComment(btn){
+  let span = btn.querySelector('span');
+  span.textContent = parseInt(span.textContent) + 1;
+}
+function subscribe(){
+  let email = document.getElementById('emailInput').value.trim();
+  if(!email || !email.includes('@')){ alert('Enter a valid email'); return; }
+  document.getElementById('subMsg').textContent = 'Thanks! You are now subscribed, Gooner! 🔴';
+  document.getElementById('emailInput').value = '';
+}
+</script>
+
+</body>
+</html>
